@@ -1,0 +1,35 @@
+name: Rights, credit or removal request
+description: Ask meteosimaji to review a skin, correct a credit or stop distributing a file.
+title: "[Rights] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report will be public. English and Japanese are welcome.
+        Keep personal information and private documents out of the form.
+        For a confidential request, please contact [@simajilord on X](https://x.com/simajilord) directly.
+  - type: input
+    id: work
+    attributes:
+      label: Which skin or file is this about?
+      description: Give the character name, file path or a link to the release.
+    validations:
+      required: true
+  - type: dropdown
+    id: request
+    attributes:
+      label: What would you like me to do?
+      options:
+        - Stop distributing the work
+        - Correct a credit or link
+        - Review a possible rights issue
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should I know?
+      description: Describe the concern and the change you want. A public source or guideline link helps. No identity documents are needed.
+    validations:
+      required: true
