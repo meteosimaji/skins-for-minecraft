@@ -16,6 +16,16 @@ Choose Slim and turn on the outer layers. The pink hood frames a pale collar. A 
 
 This is unofficial fan art of [Chiffon](https://booth.pm/ja/items/5354471) by あまとうさぎ · ©あまとうさぎ. Pixel skin and in-game screenshots by meteosimaji.
 
+## Plum · プラム
+
+![Plum in Java Edition, from the front, at an angle and from the back](skins/plum/screenshots/turnaround.png)
+
+[Download Plum · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/plum-v1.0.0/plum-slim.png)　·　[Close-ups and armor](skins/plum/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. Deep pink hair frames a white collar. Lavender sleeves and matching shoes echo the trim around the hem.
+
+This is unofficial fan art of [Plum](https://booth.pm/ja/items/7770415) by あまとうさぎ · ©komado. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Salt · ソルト
 
 ![Salt in Java Edition, from the front, at an angle and from the back](skins/salt/screenshots/turnaround.png)
