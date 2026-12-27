@@ -86,6 +86,16 @@ Choose Slim and turn on the outer layers. A black pixel face stands out on the w
 
 This is unofficial fan art of [Salt](https://booth.pm/ja/items/8962830) by あまとうさぎ · ©komado. Pixel skin and in-game screenshots by meteosimaji.
 
+## Sephira · セフィラ
+
+![Sephira in Java Edition, from the front, at an angle and from the back](skins/sephira/screenshots/turnaround.png)
+
+[Download Sephira · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/sephira-v1.0.0/sephira-slim.png)　·　[Close-ups and armor](skins/sephira/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. The blue bow matches the highlights at the sides of the hair. A gold clip sits just above the fringe.
+
+This is unofficial fan art of [Sephira](https://booth.pm/ja/items/2953001) by ぷらすわん · @有坂みと. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Chocolat · ショコラ
 
 ![Chocolat in Java Edition, from the front, at an angle and from the back](skins/chocolat/screenshots/turnaround.png)
