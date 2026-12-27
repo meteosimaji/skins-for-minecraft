@@ -26,6 +26,16 @@ Choose Slim and turn on the outer layers. Look for the black hair clip, red cuff
 
 This is unofficial fan art of [Karin](https://booth.pm/ja/items/3470989) by あまとうさぎ. Pixel skin and in-game screenshots by meteosimaji.
 
+## Milk Re · ミルク Re
+
+![Milk Re in Java Edition, from the front, at an angle and from the back](skins/milk-re/screenshots/turnaround.png)
+
+[Download Milk Re · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/milk-re-v1.0.0/milk-re-slim.png)　·　[Close-ups and armor](skins/milk-re/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. A pink bow sits at the collar of the blue jacket. The pale cuffs match the stripes on the socks.
+
+This is unofficial fan art of [Milk Re](https://booth.pm/ja/items/2953391) by あまとうさぎ. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Plum · プラム
 
 ![Plum in Java Edition, from the front, at an angle and from the back](skins/plum/screenshots/turnaround.png)
