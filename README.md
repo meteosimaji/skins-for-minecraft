@@ -26,13 +26,25 @@ This is an unofficial fan work of [Drunken Goddess Reflux](https://store.steampo
 
 Choose Slim. Keep the outer layers on to see the curled horns, hair tips and bells. Please follow the [original creator’s fan content guidelines](https://alliance-arts.co.jp/en/news-detail/2794/).
 
+## Marine · 初音ミク・重音テト・鏡音レン
+
+![Hatsune Miku, Kasane Teto and Kagamine Len from left to right on a beach in Minecraft](skins/marine/screenshots/lineup.png)
+
+[Miku PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.0/miku-marine-slim.png)　·　[Teto PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.0/teto-marine-slim.png)　·　[Len PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.0/len-marine-slim.png)
+
+[See each skin from all sides](skins/marine/)　·　[All three skins in one ZIP](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.0/marine-v1.0.0.zip)
+
+Choose Slim and turn on the outer layers. From left to right, Miku wears turquoise, Teto wears red and Len wears yellow.
+
+This unofficial fan art depicts Hatsune Miku and Kagamine Len by Crypton Future Media, Inc. under the [Piapro Character License](https://piapro.jp/license/pcl). Kasane Teto © 線・小山乃舞世・TWINDRILL. See [Kasane Teto’s character guidelines](https://kasaneteto.jp/guideline/character.html).
+
 ## How to wear it
 
 1. Save the 64 × 64 PNG using the download link above. The large pictures are previews.
 2. In the Minecraft Launcher, open Minecraft: Java Edition → Skins → New skin.
 3. Choose Slim, browse to the PNG and select Save & Use.
 
-No mods or resource packs are needed to wear this skin. You can use and personalize it without contacting meteosimaji. Please respect the original creator’s rights and read the credits for [Chocolat](skins/chocolat/#credits-and-use) or [Femme Soule](skins/femme-soule/#credits-and-use).
+No mods or resource packs are needed to wear these skins. You can wear them and make personal edits without contacting meteosimaji. Please respect the original creators’ rights and read the credits for [Chocolat](skins/chocolat/#credits-and-use), [Femme Soule](skins/femme-soule/#credits-and-use) or [Marine](skins/marine/#credits-and-use).
 
 ## Contact
 
