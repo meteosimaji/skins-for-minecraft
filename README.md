@@ -136,6 +136,16 @@ Choose Slim and turn on the outer layers. Deep pink hair frames a white collar. 
 
 This is unofficial fan art of [Plum](https://booth.pm/ja/items/7770415) by あまとうさぎ · ©komado. Pixel skin and in-game screenshots by meteosimaji.
 
+## pokke · ポッケ
+
+![pokke in Java Edition, from the front, at an angle and from the back](skins/pokke/screenshots/turnaround.png)
+
+[Download pokke · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/pokke-v1.0.0/pokke-slim.png)　·　[Close-ups and armor](skins/pokke/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. Peach hair and shoes frame a pale sailor outfit with a lavender collar and matching cuffs.
+
+This is unofficial fan art of [pokke](https://booth.pm/ja/items/3718567) by もち山金魚. Pixel skin and in-game screenshots by meteosimaji.
+
 ## RearAlice · リア-アリス
 
 ![RearAlice in Java Edition, from the front, at an angle and from the back](skins/rear-alice/screenshots/turnaround.png)
