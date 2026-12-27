@@ -86,6 +86,16 @@ Choose Slim and turn on the outer layers. A pink bow sits at the collar of the b
 
 This is unofficial fan art of [Milk Re](https://booth.pm/ja/items/2953391) by あまとうさぎ. Pixel skin and in-game screenshots by meteosimaji.
 
+## Minahoshi · みなほし
+
+![Minahoshi in Java Edition, from the front, at an angle and from the back](skins/minahoshi/screenshots/turnaround.png)
+
+[Download Minahoshi · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/minahoshi-v1.0.0/minahoshi-slim.png)　·　[Close-ups and armor](skins/minahoshi/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. A white flower and green leaves sit across the back of the dusty pink outfit.
+
+This is unofficial fan art of [Minahoshi](https://booth.pm/ja/items/2693309) by もち山金魚. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Mint · ミント
 
 ![Mint in Java Edition, from the front, at an angle and from the back](skins/mint/screenshots/turnaround.png)
