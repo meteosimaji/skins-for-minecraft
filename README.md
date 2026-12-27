@@ -226,6 +226,16 @@ Choose Slim and turn on the outer layers. Long blond hair falls behind the white
 
 This is unofficial fan art of [RearAlice](https://booth.pm/ja/items/2146588) by ぷらすわん · 有坂みと. Pixel skin and in-game screenshots by meteosimaji.
 
+## Rindo · 竜胆
+
+![Rindo in Java Edition, from the front, at an angle and from the back](skins/rindo/screenshots/turnaround.png)
+
+[Download Rindo · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/rindo-v1.0.0/rindo-slim.png)　·　[Close-ups and armor](skins/rindo/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. A gold bow sits beneath the long teal hair. Red and violet bands run along the sleeves.
+
+This is unofficial fan art of [Rindo](https://booth.pm/ja/items/3443188) by STUDIO JINGO · ©ジンゴ. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Ruche · ルーシュ
 
 ![Ruche in Java Edition, from the front, at an angle and from the back](skins/ruche/screenshots/turnaround.png)
