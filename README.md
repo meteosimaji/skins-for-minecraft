@@ -16,6 +16,16 @@ Choose Slim and turn on the outer layers. The pink hood frames a pale collar. A 
 
 This is unofficial fan art of [Chiffon](https://booth.pm/ja/items/5354471) by あまとうさぎ · ©あまとうさぎ. Pixel skin and in-game screenshots by meteosimaji.
 
+## Karin · カリン
+
+![Karin in Java Edition, from the front, at an angle and from the back](skins/karin/screenshots/turnaround.png)
+
+[Download Karin · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/karin-v1.0.0/karin-slim.png)　·　[Close-ups and armor](skins/karin/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. Look for the black hair clip, red cuffs and black skirt with a pale border.
+
+This is unofficial fan art of [Karin](https://booth.pm/ja/items/3470989) by あまとうさぎ. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Plum · プラム
 
 ![Plum in Java Edition, from the front, at an angle and from the back](skins/plum/screenshots/turnaround.png)
