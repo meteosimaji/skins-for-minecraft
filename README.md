@@ -36,6 +36,16 @@ Choose Slim and turn on the outer layers. A pink bow sits at the collar of the b
 
 This is unofficial fan art of [Milk Re](https://booth.pm/ja/items/2953391) by あまとうさぎ. Pixel skin and in-game screenshots by meteosimaji.
 
+## Mint · ミント
+
+![Mint in Java Edition, from the front, at an angle and from the back](skins/mint/screenshots/turnaround.png)
+
+[Download Mint · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/mint-v1.0.0/mint-slim.png)　·　[Close-ups and armor](skins/mint/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. The bow and cuffs share the same pink trim. The icy blue hair falls over a navy collar at the back.
+
+This is unofficial fan art of [Mint](https://booth.pm/ja/items/2258111) by あまとうさぎ. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Plum · プラム
 
 ![Plum in Java Edition, from the front, at an angle and from the back](skins/plum/screenshots/turnaround.png)
