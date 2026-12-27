@@ -6,6 +6,16 @@ I use AI to help create the skins in this gallery.
 
 > NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
 
+## Chiffon · シフォン
+
+![Chiffon in Java Edition, from the front, at an angle and from the back](skins/chiffon/screenshots/turnaround.png)
+
+[Download Chiffon · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/chiffon-v1.0.0/chiffon-slim.png)　·　[Close-ups and armor](skins/chiffon/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. The pink hood frames a pale collar. A dark band on one leg breaks up the pink and white stripes.
+
+This is unofficial fan art of [Chiffon](https://booth.pm/ja/items/5354471) by あまとうさぎ · ©あまとうさぎ. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Salt · ソルト
 
 ![Salt in Java Edition, from the front, at an angle and from the back](skins/salt/screenshots/turnaround.png)
