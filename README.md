@@ -26,7 +26,7 @@ This is an unofficial fan work of [Drunken Goddess Reflux](https://store.steampo
 
 Choose Slim. Keep the outer layers on to see the curled horns, hair tips and bells. Please follow the [original creator’s fan content guidelines](https://alliance-arts.co.jp/en/news-detail/2794/).
 
-## Marine · 初音ミク・重音テト・鏡音レン
+## Marine · Hatsune Miku, Kasane Teto & Kagamine Len（初音ミク・重音テト・鏡音レン）
 
 ![Hatsune Miku, Kasane Teto and Kagamine Len from left to right on a beach in Minecraft](skins/marine/screenshots/lineup.png)
 

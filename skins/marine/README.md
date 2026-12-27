@@ -1,4 +1,4 @@
-# Marine · 初音ミク・重音テト・鏡音レン
+# Marine · Hatsune Miku, Kasane Teto & Kagamine Len（初音ミク・重音テト・鏡音レン）
 
 [Back to the gallery](../../README.md)　·　[Download all three skins](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.0/marine-v1.0.0.zip)　·　[Skin use terms](../../LICENSE.md)
 
