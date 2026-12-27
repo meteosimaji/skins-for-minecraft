@@ -46,6 +46,16 @@ Choose Slim and turn on the outer layers. Long pale hair falls below the dark ca
 
 This is unofficial fan art of [Kipfel](https://booth.pm/ja/items/5813187) by もち山金魚. Pixel skin and in-game screenshots by meteosimaji.
 
+## Kumaly · クマリ
+
+![Kumaly in Java Edition, from the front, at an angle and from the back](skins/kumaly/screenshots/turnaround.png)
+
+[Download Kumaly · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/kumaly-v1.0.0/kumaly-slim.png)　·　[Close-ups and armor](skins/kumaly/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. Dark ears peek out above the pale hair. The striped sleeves match the blue bands on the boots.
+
+This is unofficial fan art of [Kumaly](https://booth.pm/ja/items/7928592) by STUDIO JINGO · ©ジンゴ. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Mamehinata · まめひなた
 
 ![Mamehinata in Java Edition, from the front, at an angle and from the back](skins/mamehinata/screenshots/turnaround.png)
