@@ -56,6 +56,16 @@ Choose Slim and turn on the outer layers. A teal headband matches the shoes and 
 
 This is unofficial fan art of [Mamehinata](https://booth.pm/ja/items/4340548) by もち山金魚. Pixel skin and in-game screenshots by meteosimaji.
 
+## Manuka · マヌカ
+
+![Manuka in Java Edition, from the front, at an angle and from the back](skins/manuka/screenshots/turnaround.png)
+
+[Download Manuka · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/manuka-v1.0.0/manuka-slim.png)　·　[Close-ups and armor](skins/manuka/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. A turquoise bow sits under the chin, and a white belt wraps around the brown outfit.
+
+This is unofficial fan art of [Manuka](https://booth.pm/ja/items/5058077) by STUDIO JINGO · ©ジンゴ. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Maple · メープル
 
 ![Maple in Java Edition, from the front, at an angle and from the back](skins/maple/screenshots/turnaround.png)
