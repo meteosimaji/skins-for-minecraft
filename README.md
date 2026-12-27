@@ -18,11 +18,11 @@ This is unofficial fan art of [Chocolat](https://booth.pm/en/items/6405390) by [
 
 This is an unofficial fan work of [Drunken Goddess Reflux](https://store.steampowered.com/app/4150720/?l=english) (PUKEY GODDESS SHOT TRICK). Character design by odyk. Original game ©Alliance Arts Inc.
 
-![Femme Soule wearing Classic, Santa and Ribbon in Minecraft, from left to right](skins/femme-soule/screenshots/lineup.png)
+![Femme Soule wearing Classic, Santa and Ribbon in Minecraft, from left to right](https://raw.githubusercontent.com/meteosimaji/skins-for-minecraft/femme-soule-v1.0.1/skins/femme-soule/screenshots/lineup.png)
 
-[Classic PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.0/femme-soule-classic-slim.png)　·　[Santa PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.0/femme-soule-santa-slim.png)　·　[Ribbon PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.0/femme-soule-ribbon-slim.png)
+[Classic PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.1/femme-soule-classic-slim.png)　·　[Santa PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.1/femme-soule-santa-slim.png)　·　[Ribbon PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.1/femme-soule-ribbon-slim.png)
 
-[See each outfit from all sides](skins/femme-soule/)　·　[All three outfits in one ZIP](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.0/femme-soule-v1.0.0.zip)
+[See each outfit from all sides](skins/femme-soule/)　·　[All three outfits in one ZIP](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.1/femme-soule-v1.0.1.zip)
 
 Choose Slim. Keep the outer layers on to see the curled horns, hair tips and bells. Please follow the [original creator’s fan content guidelines](https://alliance-arts.co.jp/en/news-detail/2794/).
 

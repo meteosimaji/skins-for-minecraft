@@ -2,45 +2,47 @@
 
 This is an unofficial fan work of [Drunken Goddess Reflux](https://store.steampowered.com/app/4150720/?l=english) (PUKEY GODDESS SHOT TRICK). Character design by odyk. Original game ©Alliance Arts Inc.
 
-[Back to the gallery](../../README.md)　·　[All three outfits in one ZIP](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.0/femme-soule-v1.0.0.zip)　·　[Use terms](../../LICENSE.md)
+[Back to the gallery](../../README.md)　·　[All three outfits in one ZIP](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.1/femme-soule-v1.0.1.zip)　·　[Use terms](../../LICENSE.md)
 
-![Classic, Santa and Ribbon in order on three Slim mannequins](screenshots/lineup.png)
+![Classic, Santa and Ribbon in order on three Slim mannequins](https://raw.githubusercontent.com/meteosimaji/skins-for-minecraft/femme-soule-v1.0.1/skins/femme-soule/screenshots/lineup.png)
 
 ## Choose an outfit
 
-[Classic PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.0/femme-soule-classic-slim.png)　·　[Santa PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.0/femme-soule-santa-slim.png)　·　[Ribbon PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.0/femme-soule-ribbon-slim.png)
+Femme’s right eye (on your left) is now charcoal in all three outfits. Her pink eye and mint hair streak are unchanged.
+
+[Classic PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.1/femme-soule-classic-slim.png)　·　[Santa PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.1/femme-soule-santa-slim.png)　·　[Ribbon PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.1/femme-soule-ribbon-slim.png)
 
 Each link saves one 64 × 64 PNG. In the Minecraft Launcher, choose Minecraft: Java Edition → Skins → New skin. Select Slim (3-pixel arms), choose the downloaded PNG and select Save & Use. Turn on the outer layers in Skin Customization to see the details. No mods are needed.
 
 ## Classic
 
-[Download Classic](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.0/femme-soule-classic-slim.png)　·　[View the PNG](femme-soule-classic-slim.png)
+[Download Classic](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.1/femme-soule-classic-slim.png)　·　[View the PNG](femme-soule-classic-slim.png)
 
 Look for the bell on the black bow, the cross at the waist and the tail curling down the right leg.
 
-![Classic outfit shown from the front, at an angle and from the back in Minecraft](screenshots/classic-turnaround.png)
+![Classic outfit shown from the front, at an angle and from the back in Minecraft](https://raw.githubusercontent.com/meteosimaji/skins-for-minecraft/femme-soule-v1.0.1/skins/femme-soule/screenshots/classic-turnaround.png)
 
-[Face and collar](screenshots/classic-detail.png)　·　[Both sides](screenshots/classic-sides.png)　·　[Layers and armor](screenshots/classic-armor.png)
+[Face and collar](https://raw.githubusercontent.com/meteosimaji/skins-for-minecraft/femme-soule-v1.0.1/skins/femme-soule/screenshots/classic-detail.png)　·　[Both sides](https://raw.githubusercontent.com/meteosimaji/skins-for-minecraft/femme-soule-v1.0.1/skins/femme-soule/screenshots/classic-sides.png)　·　[Layers and armor](https://raw.githubusercontent.com/meteosimaji/skins-for-minecraft/femme-soule-v1.0.1/skins/femme-soule/screenshots/classic-armor.png)
 
 ## Santa
 
-[Download Santa](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.0/femme-soule-santa-slim.png)　·　[View the PNG](femme-soule-santa-slim.png)
+[Download Santa](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.1/femme-soule-santa-slim.png)　·　[View the PNG](femme-soule-santa-slim.png)
 
 The red cap has a white band between the horns. A gold bell, a fur-trimmed hem and bows on the shoes complete the outfit.
 
-![Santa outfit shown from the front, at an angle and from the back in Minecraft](screenshots/santa-turnaround.png)
+![Santa outfit shown from the front, at an angle and from the back in Minecraft](https://raw.githubusercontent.com/meteosimaji/skins-for-minecraft/femme-soule-v1.0.1/skins/femme-soule/screenshots/santa-turnaround.png)
 
-[Face and collar](screenshots/santa-detail.png)　·　[Both sides](screenshots/santa-sides.png)　·　[Layers and armor](screenshots/santa-armor.png)
+[Face and collar](https://raw.githubusercontent.com/meteosimaji/skins-for-minecraft/femme-soule-v1.0.1/skins/femme-soule/screenshots/santa-detail.png)　·　[Both sides](https://raw.githubusercontent.com/meteosimaji/skins-for-minecraft/femme-soule-v1.0.1/skins/femme-soule/screenshots/santa-sides.png)　·　[Layers and armor](https://raw.githubusercontent.com/meteosimaji/skins-for-minecraft/femme-soule-v1.0.1/skins/femme-soule/screenshots/santa-armor.png)
 
 ## Ribbon
 
-[Download Ribbon](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.0/femme-soule-ribbon-slim.png)　·　[View the PNG](femme-soule-ribbon-slim.png)
+[Download Ribbon](https://github.com/meteosimaji/skins-for-minecraft/releases/download/femme-soule-v1.0.1/femme-soule-ribbon-slim.png)　·　[View the PNG](femme-soule-ribbon-slim.png)
 
 The two loops meet under a silver bell. Follow the red sash diagonally around the waist and spot the small, separate bows on the shoes.
 
-![Ribbon outfit shown from the front, at an angle and from the back in Minecraft](screenshots/ribbon-turnaround.png)
+![Ribbon outfit shown from the front, at an angle and from the back in Minecraft](https://raw.githubusercontent.com/meteosimaji/skins-for-minecraft/femme-soule-v1.0.1/skins/femme-soule/screenshots/ribbon-turnaround.png)
 
-[Face and collar](screenshots/ribbon-detail.png)　·　[Both sides](screenshots/ribbon-sides.png)　·　[Layers and armor](screenshots/ribbon-armor.png)
+[Face and collar](https://raw.githubusercontent.com/meteosimaji/skins-for-minecraft/femme-soule-v1.0.1/skins/femme-soule/screenshots/ribbon-detail.png)　·　[Both sides](https://raw.githubusercontent.com/meteosimaji/skins-for-minecraft/femme-soule-v1.0.1/skins/femme-soule/screenshots/ribbon-sides.png)　·　[Layers and armor](https://raw.githubusercontent.com/meteosimaji/skins-for-minecraft/femme-soule-v1.0.1/skins/femme-soule/screenshots/ribbon-armor.png)
 
 ## In-game views
 
