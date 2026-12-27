@@ -66,6 +66,16 @@ Choose Slim and turn on the outer layers. A blue clip holds the side fringe in p
 
 This is unofficial fan art of [Nayu](https://booth.pm/ja/items/4023598) by ぷらすわん · 有坂みと. Pixel skin and in-game screenshots by meteosimaji.
 
+## Platinum · プラチナ
+
+![Platinum in Java Edition, from the front, at an angle and from the back](skins/platinum/screenshots/turnaround.png)
+
+[Download Platinum · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/platinum-v1.0.0/platinum-slim.png)　·　[Close-ups and armor](skins/platinum/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. Two dark clips stand out against the silver hair. The loose sleeves frame a narrow charcoal tie.
+
+This is unofficial fan art of [Platinum](https://booth.pm/ja/items/3950859) by ぷらすわん · @有坂みと. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Plum · プラム
 
 ![Plum in Java Edition, from the front, at an angle and from the back](skins/plum/screenshots/turnaround.png)
