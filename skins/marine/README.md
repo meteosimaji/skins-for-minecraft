@@ -2,7 +2,7 @@
 
 [Back to the gallery](../../README.md)　·　[Download all three skins](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.1/marine-v1.0.1.zip)　·　[Skin use terms](../../LICENSE.md)
 
-![Hatsune Miku, Kasane Teto and Kagamine Len from left to right on a beach in Minecraft](screenshots/lineup.png)
+![Hatsune Miku, Kasane Teto and Kagamine Len from left to right on a beach in Minecraft](https://raw.githubusercontent.com/meteosimaji/skins-for-minecraft/marine-v1.0.1/skins/marine/screenshots/lineup.png)
 
 [Miku PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.1/miku-marine-slim.png)　·　[Teto PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.1/teto-marine-slim.png)　·　[Len PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.1/len-marine-slim.png)
 
@@ -36,7 +36,7 @@ Teto’s tapered curls frame a blue-gray UTAU collar with a red button placket. 
 
 Len’s dark sailor collar forms a shallow V at the knot of his yellow tie. The side views show the white headset, microphone and red 02 on his left arm.
 
-![Kagamine Len in the Marine outfit from the front, at an angle and from behind](screenshots/len-turnaround.png)
+![Kagamine Len in the Marine outfit from the front, at an angle and from behind](https://raw.githubusercontent.com/meteosimaji/skins-for-minecraft/marine-v1.0.1/skins/marine/screenshots/len-turnaround.png)
 
 [Face and collar](screenshots/len-detail.png)　·　[Side views](screenshots/len-sides.png)　·　[Layers and armor](screenshots/len-armor.png)
 

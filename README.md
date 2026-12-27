@@ -28,7 +28,7 @@ Choose Slim. Keep the outer layers on to see the curled horns, hair tips and bel
 
 ## Marine · Hatsune Miku, Kasane Teto & Kagamine Len（初音ミク・重音テト・鏡音レン）
 
-![Hatsune Miku, Kasane Teto and Kagamine Len from left to right on a beach in Minecraft](skins/marine/screenshots/lineup.png)
+![Hatsune Miku, Kasane Teto and Kagamine Len from left to right on a beach in Minecraft](https://raw.githubusercontent.com/meteosimaji/skins-for-minecraft/marine-v1.0.1/skins/marine/screenshots/lineup.png)
 
 [Miku PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.1/miku-marine-slim.png)　·　[Teto PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.1/teto-marine-slim.png)　·　[Len PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.1/len-marine-slim.png)
 
