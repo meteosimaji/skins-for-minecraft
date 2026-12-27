@@ -116,6 +116,16 @@ Choose Slim and turn on the outer layers. The red bow sits between white sleeves
 
 This is unofficial fan art of [Merino](https://booth.pm/ja/items/2351859) by ポンデロニウム研究所. Pixel skin and in-game screenshots by meteosimaji.
 
+## Midaris · 蠱惑のミダリス
+
+![Midaris in Java Edition, from the front, at an angle and from the back](skins/midaris/screenshots/turnaround.png)
+
+[Download Midaris · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/midaris-v1.0.0/midaris-slim.png)　·　[Close-ups and armor](skins/midaris/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. Gold trim runs along the dark jacket and cuffs. A long pale lock falls down the center of the back.
+
+This is unofficial fan art of [Midaris](https://booth.pm/ja/items/8775542) by KUROMARU9 · ©kuromaru9. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Milfy · ミルフィ
 
 ![Milfy in Java Edition, from the front, at an angle and from the back](skins/milfy/screenshots/turnaround.png)
