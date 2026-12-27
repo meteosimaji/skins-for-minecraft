@@ -2,6 +2,8 @@
 
 Free pixel skins for Minecraft, with in-game views to help you choose.
 
+I use AI to help create the skins in this gallery.
+
 > NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
 
 ## Chocolat · ショコラ
