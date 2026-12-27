@@ -46,6 +46,16 @@ Choose Slim and turn on the outer layers. Long pale hair falls below the dark ca
 
 This is unofficial fan art of [Kipfel](https://booth.pm/ja/items/5813187) by もち山金魚. Pixel skin and in-game screenshots by meteosimaji.
 
+## Mamehinata · まめひなた
+
+![Mamehinata in Java Edition, from the front, at an angle and from the back](skins/mamehinata/screenshots/turnaround.png)
+
+[Download Mamehinata · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/mamehinata-v1.0.0/mamehinata-slim.png)　·　[Close-ups and armor](skins/mamehinata/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. A teal headband matches the shoes and the little bag on the back of the orange jacket.
+
+This is unofficial fan art of [Mamehinata](https://booth.pm/ja/items/4340548) by もち山金魚. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Maple · メープル
 
 ![Maple in Java Edition, from the front, at an angle and from the back](skins/maple/screenshots/turnaround.png)
