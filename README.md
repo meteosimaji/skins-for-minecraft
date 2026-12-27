@@ -36,6 +36,16 @@ Choose Slim and turn on the outer layers. A long red tie matches the ribbon at t
 
 This is unofficial fan art of [Guild Receptionist](https://booth.pm/ja/items/1568317) by ぷらすわん · 有坂みと. Pixel skin and in-game screenshots by meteosimaji.
 
+## Imeris · イメリス
+
+![Imeris in Java Edition, from the front, at an angle and from the back](skins/imeris/screenshots/turnaround.png)
+
+[Download Imeris · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/imeris-v1.0.0/imeris-slim.png)　·　[Close-ups and armor](skins/imeris/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. Blue hair frames the white cap. Twin rows of dark buttons follow the pink trim down the front.
+
+This is unofficial fan art of [Imeris](https://booth.pm/ja/items/3040745) by STUDIO JINGO · ©ジンゴ. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Karin · カリン
 
 ![Karin in Java Edition, from the front, at an angle and from the back](skins/karin/screenshots/turnaround.png)
