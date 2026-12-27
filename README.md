@@ -6,6 +6,16 @@ I use AI to help create the skins in this gallery.
 
 > NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
 
+## ASH · アッシュ
+
+![ASH in Java Edition, from the front, at an angle and from the back](skins/ash/screenshots/turnaround.png)
+
+[Download ASH · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/ash-v1.0.0/ash-slim.png)　·　[Close-ups and armor](skins/ash/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. The black cap and jacket frame silver hair. A small red tab sits below the crossed white bands.
+
+This is unofficial fan art of [ASH](https://booth.pm/ja/items/3234473) by ぷらすわん · ©有坂みと. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Chiffon · シフォン
 
 ![Chiffon in Java Edition, from the front, at an angle and from the back](skins/chiffon/screenshots/turnaround.png)
