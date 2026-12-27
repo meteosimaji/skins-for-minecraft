@@ -36,6 +36,16 @@ Choose Slim and turn on the outer layers. Look for the black hair clip, red cuff
 
 This is unofficial fan art of [Karin](https://booth.pm/ja/items/3470989) by あまとうさぎ. Pixel skin and in-game screenshots by meteosimaji.
 
+## Maple · メープル
+
+![Maple in Java Edition, from the front, at an angle and from the back](skins/maple/screenshots/turnaround.png)
+
+[Download Maple · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/maple-v1.0.0/maple-slim.png)　·　[Close-ups and armor](skins/maple/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. The green neck bow and side ribbon stand out against a brown dress and white sleeves.
+
+This is unofficial fan art of [Maple](https://booth.pm/ja/items/1948102) by ぷらすわん · 有坂みと. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Milfy · ミルフィ
 
 ![Milfy in Java Edition, from the front, at an angle and from the back](skins/milfy/screenshots/turnaround.png)
