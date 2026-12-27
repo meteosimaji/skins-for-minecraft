@@ -36,6 +36,16 @@ Choose Slim and turn on the outer layers. Look for the black hair clip, red cuff
 
 This is unofficial fan art of [Karin](https://booth.pm/ja/items/3470989) by あまとうさぎ. Pixel skin and in-game screenshots by meteosimaji.
 
+## Milfy · ミルフィ
+
+![Milfy in Java Edition, from the front, at an angle and from the back](skins/milfy/screenshots/turnaround.png)
+
+[Download Milfy · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/milfy-v1.0.0/milfy-slim.png)　·　[Close-ups and armor](skins/milfy/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. Mint ribbons and a gold hair ornament add color to the black sleeves and white skirt.
+
+This is unofficial fan art of [Milfy](https://booth.pm/ja/items/6571299) by ぷらすわん · ©有坂みと. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Milk Re · ミルク Re
 
 ![Milk Re in Java Edition, from the front, at an angle and from the back](skins/milk-re/screenshots/turnaround.png)
