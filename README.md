@@ -26,6 +26,16 @@ Choose Slim and turn on the outer layers. The pink hood frames a pale collar. A 
 
 This is unofficial fan art of [Chiffon](https://booth.pm/ja/items/5354471) by あまとうさぎ · ©あまとうさぎ. Pixel skin and in-game screenshots by meteosimaji.
 
+## Guild Receptionist · 受付嬢さん
+
+![Guild Receptionist in Java Edition, from the front, at an angle and from the back](skins/guild-receptionist/screenshots/turnaround.png)
+
+[Download Guild Receptionist · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/guild-receptionist-v1.0.0/guild-receptionist-slim.png)　·　[Close-ups and armor](skins/guild-receptionist/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. A long red tie matches the ribbon at the back of the dark cap.
+
+This is unofficial fan art of [Guild Receptionist](https://booth.pm/ja/items/1568317) by ぷらすわん · 有坂みと. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Karin · カリン
 
 ![Karin in Java Edition, from the front, at an angle and from the back](skins/karin/screenshots/turnaround.png)
