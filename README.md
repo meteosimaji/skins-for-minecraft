@@ -216,6 +216,16 @@ Choose Slim and turn on the outer layers. The dark sleeves frame an ivory coat w
 
 This is unofficial fan art of [Suzuhana](https://booth.pm/ja/items/2408707) by もち山金魚. Pixel skin and in-game screenshots by meteosimaji.
 
+## tamakero · たまけろ
+
+![tamakero in Java Edition, from the front, at an angle and from the back](skins/tamakero/screenshots/turnaround.png)
+
+[Download tamakero · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/tamakero-v1.0.0/tamakero-slim.png)　·　[Close-ups and armor](skins/tamakero/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. The green hair contrasts with a pink collar and a small square pack on the back.
+
+This is unofficial fan art of [tamakero](https://booth.pm/ja/items/2357296) by もち山金魚. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Trusie · トルーシェ
 
 ![Trusie in Java Edition, from the front, at an angle and from the back](skins/trusie/screenshots/turnaround.png)
