@@ -56,6 +56,16 @@ Choose Slim and turn on the outer layers. The bow and cuffs share the same pink 
 
 This is unofficial fan art of [Mint](https://booth.pm/ja/items/2258111) by あまとうさぎ. Pixel skin and in-game screenshots by meteosimaji.
 
+## Nayu · ナユ
+
+![Nayu in Java Edition, from the front, at an angle and from the back](skins/nayu/screenshots/turnaround.png)
+
+[Download Nayu · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/nayu-v1.0.0/nayu-slim.png)　·　[Close-ups and armor](skins/nayu/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. A blue clip holds the side fringe in place. A matching blue strap hangs beside the black shorts.
+
+This is unofficial fan art of [Nayu](https://booth.pm/ja/items/4023598) by ぷらすわん · 有坂みと. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Plum · プラム
 
 ![Plum in Java Edition, from the front, at an angle and from the back](skins/plum/screenshots/turnaround.png)
