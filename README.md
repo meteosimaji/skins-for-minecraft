@@ -216,6 +216,16 @@ Choose Slim and turn on the outer layers. A black pixel face stands out on the w
 
 This is unofficial fan art of [Salt](https://booth.pm/ja/items/8962830) by あまとうさぎ · ©komado. Pixel skin and in-game screenshots by meteosimaji.
 
+## Selestia · セレスティア
+
+![Selestia in Java Edition, from the front, at an angle and from the back](skins/selestia/screenshots/turnaround.png)
+
+[Download Selestia · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/selestia-v1.0.0/selestia-slim.png)　·　[Close-ups and armor](skins/selestia/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. Pink hair falls over a white jacket with gold trim and dark sleeves.
+
+This is unofficial fan art of [Selestia](https://booth.pm/ja/items/4035411) by STUDIO JINGO · ©ジンゴ. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Sephira · セフィラ
 
 ![Sephira in Java Edition, from the front, at an angle and from the back](skins/sephira/screenshots/turnaround.png)
