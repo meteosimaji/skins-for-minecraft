@@ -96,6 +96,16 @@ Choose Slim and turn on the outer layers. Deep pink hair frames a white collar. 
 
 This is unofficial fan art of [Plum](https://booth.pm/ja/items/7770415) by あまとうさぎ · ©komado. Pixel skin and in-game screenshots by meteosimaji.
 
+## RearAlice · リア-アリス
+
+![RearAlice in Java Edition, from the front, at an angle and from the back](skins/rear-alice/screenshots/turnaround.png)
+
+[Download RearAlice · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/rear-alice-v1.0.0/rear-alice-slim.png)　·　[Close-ups and armor](skins/rear-alice/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. Long blond hair falls behind the white sleeves. The dark headpiece has a blue stripe at the side.
+
+This is unofficial fan art of [RearAlice](https://booth.pm/ja/items/2146588) by ぷらすわん · 有坂みと. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Ruche · ルーシュ
 
 ![Ruche in Java Edition, from the front, at an angle and from the back](skins/ruche/screenshots/turnaround.png)
