@@ -106,6 +106,16 @@ Choose Slim and turn on the outer layers. Gold stripes cross the black sleeves. 
 
 This is unofficial fan art of [Melvii](https://booth.pm/ja/items/8727844) by なりきり本舗. Pixel skin and in-game screenshots by meteosimaji.
 
+## Merino · メリノ
+
+![Merino in Java Edition, from the front, at an angle and from the back](skins/merino/screenshots/turnaround.png)
+
+[Download Merino · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/merino-v1.0.0/merino-slim.png)　·　[Close-ups and armor](skins/merino/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. The red bow sits between white sleeves with dark piping. The side views show the curled horns.
+
+This is unofficial fan art of [Merino](https://booth.pm/ja/items/2351859) by ポンデロニウム研究所. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Milfy · ミルフィ
 
 ![Milfy in Java Edition, from the front, at an angle and from the back](skins/milfy/screenshots/turnaround.png)
