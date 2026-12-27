@@ -6,6 +6,16 @@ I use AI to help create the skins in this gallery.
 
 > NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
 
+## VRChat avatar fan skins
+
+Choose a portrait for more views, credits and the original creator’s terms. All skins use the Slim model with 3-pixel arms. Turn on the outer layers for the complete outfits.
+
+<table>
+<tr>
+<td align="center" width="33%"><a href="skins/salt/"><img src="skins/salt/screenshots/turnaround.png" width="260" alt="Salt · ソルト in Minecraft"><br>Salt · ソルト</a><br><a href="https://github.com/meteosimaji/skins-for-minecraft/releases/download/salt-v1.0.0/salt-slim.png">Download PNG</a></td>
+</tr>
+</table>
+
 ## Chocolat · ショコラ
 
 ![Chocolat in Java Edition, from the front, at an angle and from the back](skins/chocolat/screenshots/turnaround.png)
