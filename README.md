@@ -86,6 +86,16 @@ Choose Slim and turn on the outer layers. The green neck bow and side ribbon sta
 
 This is unofficial fan art of [Maple](https://booth.pm/ja/items/1948102) by ぷらすわん · 有坂みと. Pixel skin and in-game screenshots by meteosimaji.
 
+## Melvii · 邪竜メルヴィ
+
+![Melvii in Java Edition, from the front, at an angle and from the back](skins/melvii/screenshots/turnaround.png)
+
+[Download Melvii · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/melvii-v1.0.0/melvii-slim.png)　·　[Close-ups and armor](skins/melvii/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. Gold stripes cross the black sleeves. Purple accents echo the hair ornaments at the tips of the boots.
+
+This is unofficial fan art of [Melvii](https://booth.pm/ja/items/8727844) by なりきり本舗. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Milfy · ミルフィ
 
 ![Milfy in Java Edition, from the front, at an angle and from the back](skins/milfy/screenshots/turnaround.png)
