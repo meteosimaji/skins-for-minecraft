@@ -1,10 +1,10 @@
 # Marine · Hatsune Miku, Kasane Teto & Kagamine Len（初音ミク・重音テト・鏡音レン）
 
-[Back to the gallery](../../README.md)　·　[Download all three skins](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.0/marine-v1.0.0.zip)　·　[Skin use terms](../../LICENSE.md)
+[Back to the gallery](../../README.md)　·　[Download all three skins](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.1/marine-v1.0.1.zip)　·　[Skin use terms](../../LICENSE.md)
 
 ![Hatsune Miku, Kasane Teto and Kagamine Len from left to right on a beach in Minecraft](screenshots/lineup.png)
 
-[Miku PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.0/miku-marine-slim.png)　·　[Teto PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.0/teto-marine-slim.png)　·　[Len PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.0/len-marine-slim.png)
+[Miku PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.1/miku-marine-slim.png)　·　[Teto PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.1/teto-marine-slim.png)　·　[Len PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.1/len-marine-slim.png)
 
 ## How to wear a skin
 
@@ -12,7 +12,7 @@ Download one of the 64 × 64 PNGs above. In the Minecraft Launcher, open Minecra
 
 ## Hatsune Miku · 初音ミク
 
-[Download Miku](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.0/miku-marine-slim.png)　·　[View the PNG](miku-marine-slim.png)
+[Download Miku](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.1/miku-marine-slim.png)　·　[View the PNG](miku-marine-slim.png)
 
 Miku’s turquoise tie meets a silver collar. Her twin tails frame the white bow on the back, and a red 01 marks her left arm.
 
@@ -22,7 +22,7 @@ Miku’s turquoise tie meets a silver collar. Her twin tails frame the white bow
 
 ## Kasane Teto · 重音テト
 
-[Download Teto](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.0/teto-marine-slim.png)　·　[View the PNG](teto-marine-slim.png)
+[Download Teto](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.1/teto-marine-slim.png)　·　[View the PNG](teto-marine-slim.png)
 
 Teto’s tapered curls frame a blue-gray UTAU collar with a red button placket. Look for the small 04 on her left arm.
 
@@ -32,13 +32,13 @@ Teto’s tapered curls frame a blue-gray UTAU collar with a red button placket. 
 
 ## Kagamine Len · 鏡音レン
 
-[Download Len](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.0/len-marine-slim.png)　·　[View the PNG](len-marine-slim.png)
+[Download Len](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.1/len-marine-slim.png)　·　[View the PNG](len-marine-slim.png)
 
-Len’s yellow tie sits below a dark sailor collar. The side views show the white headset, microphone and red 02 on his left arm.
+Len’s dark sailor collar forms a shallow V at the knot of his yellow tie. The side views show the white headset, microphone and red 02 on his left arm.
 
 ![Kagamine Len in the Marine outfit from the front, at an angle and from behind](screenshots/len-turnaround.png)
 
-[Face and hair](screenshots/len-detail.png)　·　[Side views](screenshots/len-sides.png)　·　[Layers and armor](screenshots/len-armor.png)
+[Face and collar](screenshots/len-detail.png)　·　[Side views](screenshots/len-sides.png)　·　[Layers and armor](screenshots/len-armor.png)
 
 ## In-game views
 

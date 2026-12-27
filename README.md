@@ -30,9 +30,9 @@ Choose Slim. Keep the outer layers on to see the curled horns, hair tips and bel
 
 ![Hatsune Miku, Kasane Teto and Kagamine Len from left to right on a beach in Minecraft](skins/marine/screenshots/lineup.png)
 
-[Miku PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.0/miku-marine-slim.png)　·　[Teto PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.0/teto-marine-slim.png)　·　[Len PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.0/len-marine-slim.png)
+[Miku PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.1/miku-marine-slim.png)　·　[Teto PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.1/teto-marine-slim.png)　·　[Len PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.1/len-marine-slim.png)
 
-[See each skin from all sides](skins/marine/)　·　[All three skins in one ZIP](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.0/marine-v1.0.0.zip)
+[See each skin from all sides](skins/marine/)　·　[All three skins in one ZIP](https://github.com/meteosimaji/skins-for-minecraft/releases/download/marine-v1.0.1/marine-v1.0.1.zip)
 
 Choose Slim and turn on the outer layers. From left to right, Miku wears turquoise, Teto wears red and Len wears yellow.
 
