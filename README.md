@@ -216,6 +216,16 @@ Choose Slim and turn on the outer layers. The dark sleeves frame an ivory coat w
 
 This is unofficial fan art of [Suzuhana](https://booth.pm/ja/items/2408707) by もち山金魚. Pixel skin and in-game screenshots by meteosimaji.
 
+## Trusie · トルーシェ
+
+![Trusie in Java Edition, from the front, at an angle and from the back](skins/trusie/screenshots/turnaround.png)
+
+[Download Trusie · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/trusie-v1.0.0/trusie-slim.png)　·　[Close-ups and armor](skins/trusie/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. Two dark bows sit on either side of the long blond hair. The pale blue jacket has a dark cross at the collar.
+
+This is unofficial fan art of [Trusie](https://booth.pm/ja/items/2768749) by もち山金魚. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Usasaki · うささき
 
 ![Usasaki in Java Edition, from the front, at an angle and from the back](skins/usasaki/screenshots/turnaround.png)
