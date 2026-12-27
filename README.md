@@ -96,6 +96,16 @@ Choose Slim and turn on the outer layers. Deep pink hair frames a white collar. 
 
 This is unofficial fan art of [Plum](https://booth.pm/ja/items/7770415) by あまとうさぎ · ©komado. Pixel skin and in-game screenshots by meteosimaji.
 
+## Ruche · ルーシュ
+
+![Ruche in Java Edition, from the front, at an angle and from the back](skins/ruche/screenshots/turnaround.png)
+
+[Download Ruche · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/ruche-v1.0.0/ruche-slim.png)　·　[Close-ups and armor](skins/ruche/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. Look for the checked hair ornament, the gold sleeve bands and the diagonal brown strap.
+
+This is unofficial fan art of [Ruche](https://booth.pm/ja/items/1327045) by ぷらすわん · 有坂みと. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Rusk · ラスク
 
 ![Rusk in Java Edition, from the front, at an angle and from the back](skins/rusk/screenshots/turnaround.png)
