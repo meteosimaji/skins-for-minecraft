@@ -156,6 +156,16 @@ Choose Slim and turn on the outer layers. The bow and cuffs share the same pink 
 
 This is unofficial fan art of [Mint](https://booth.pm/ja/items/2258111) by あまとうさぎ. Pixel skin and in-game screenshots by meteosimaji.
 
+## Mishe · ミーシェ
+
+![Mishe in Java Edition, from the front, at an angle and from the back](skins/mishe/screenshots/turnaround.png)
+
+[Download Mishe · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/mishe-v1.0.0/mishe-slim.png)　·　[Close-ups and armor](skins/mishe/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. A gold border runs around the teal jacket and frames the dark panel on the front.
+
+This is unofficial fan art of [Mishe](https://booth.pm/ja/items/1256087) by ポンデロニウム研究所. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Nayu · ナユ
 
 ![Nayu in Java Edition, from the front, at an angle and from the back](skins/nayu/screenshots/turnaround.png)
