@@ -6,15 +6,15 @@ I use AI to help create the skins in this gallery.
 
 > NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.
 
-## VRChat avatar fan skins
+## Salt · ソルト
 
-Choose a portrait for more views, credits and the original creator’s terms. All skins use the Slim model with 3-pixel arms. Turn on the outer layers for the complete outfits.
+![Salt in Java Edition, from the front, at an angle and from the back](skins/salt/screenshots/turnaround.png)
 
-<table>
-<tr>
-<td align="center" width="33%"><a href="skins/salt/"><img src="skins/salt/screenshots/turnaround.png" width="260" alt="Salt · ソルト in Minecraft"><br>Salt · ソルト</a><br><a href="https://github.com/meteosimaji/skins-for-minecraft/releases/download/salt-v1.0.0/salt-slim.png">Download PNG</a></td>
-</tr>
-</table>
+[Download Salt · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/salt-v1.0.0/salt-slim.png)　·　[Close-ups and armor](skins/salt/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. A black pixel face stands out on the white top. The blue drawstrings pick up the color of the hair and the stripes on the socks.
+
+This is unofficial fan art of [Salt](https://booth.pm/ja/items/8962830) by あまとうさぎ · ©komado. Pixel skin and in-game screenshots by meteosimaji.
 
 ## Chocolat · ショコラ
 
