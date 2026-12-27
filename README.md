@@ -196,6 +196,16 @@ Choose Slim and turn on the outer layers. The blue bow matches the highlights at
 
 This is unofficial fan art of [Sephira](https://booth.pm/ja/items/2953001) by ぷらすわん · @有坂みと. Pixel skin and in-game screenshots by meteosimaji.
 
+## Suzuhana · すずはな
+
+![Suzuhana in Java Edition, from the front, at an angle and from the back](skins/suzuhana/screenshots/turnaround.png)
+
+[Download Suzuhana · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/suzuhana-v1.0.0/suzuhana-slim.png)　·　[Close-ups and armor](skins/suzuhana/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. The dark sleeves frame an ivory coat with a diagonal strap and a row of buttons.
+
+This is unofficial fan art of [Suzuhana](https://booth.pm/ja/items/2408707) by もち山金魚. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Usasaki · うささき
 
 ![Usasaki in Java Edition, from the front, at an angle and from the back](skins/usasaki/screenshots/turnaround.png)
