@@ -176,6 +176,16 @@ Choose Slim and turn on the outer layers. The blue bow matches the highlights at
 
 This is unofficial fan art of [Sephira](https://booth.pm/ja/items/2953001) by ぷらすわん · @有坂みと. Pixel skin and in-game screenshots by meteosimaji.
 
+## Usasaki · うささき
+
+![Usasaki in Java Edition, from the front, at an angle and from the back](skins/usasaki/screenshots/turnaround.png)
+
+[Download Usasaki · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/usasaki-v1.0.0/usasaki-slim.png)　·　[Close-ups and armor](skins/usasaki/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. A white collar frames the blue jacket. Orange stripes run around the tops of the shoes.
+
+This is unofficial fan art of [Usasaki](https://booth.pm/ja/items/3550881) by もち山金魚. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Chocolat · ショコラ
 
 ![Chocolat in Java Edition, from the front, at an angle and from the back](skins/chocolat/screenshots/turnaround.png)
