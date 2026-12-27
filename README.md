@@ -36,6 +36,16 @@ Choose Slim and turn on the outer layers. Look for the black hair clip, red cuff
 
 This is unofficial fan art of [Karin](https://booth.pm/ja/items/3470989) by あまとうさぎ. Pixel skin and in-game screenshots by meteosimaji.
 
+## Kipfel · キプフェル
+
+![Kipfel in Java Edition, from the front, at an angle and from the back](skins/kipfel/screenshots/turnaround.png)
+
+[Download Kipfel · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/kipfel-v1.0.0/kipfel-slim.png)　·　[Close-ups and armor](skins/kipfel/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. Long pale hair falls below the dark cap. Olive accents on the boots pick up the colors of the jacket.
+
+This is unofficial fan art of [Kipfel](https://booth.pm/ja/items/5813187) by もち山金魚. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Maple · メープル
 
 ![Maple in Java Edition, from the front, at an angle and from the back](skins/maple/screenshots/turnaround.png)
