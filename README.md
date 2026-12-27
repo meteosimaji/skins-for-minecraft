@@ -26,6 +26,16 @@ Choose Slim and turn on the outer layers. The pink hood frames a pale collar. A 
 
 This is unofficial fan art of [Chiffon](https://booth.pm/ja/items/5354471) by あまとうさぎ · ©あまとうさぎ. Pixel skin and in-game screenshots by meteosimaji.
 
+## Eyo · イヨ
+
+![Eyo in Java Edition, from the front, at an angle and from the back](skins/eyo/screenshots/turnaround.png)
+
+[Download Eyo · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/eyo-v1.0.0/eyo-slim.png)　·　[Close-ups and armor](skins/eyo/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. Pink hair falls over a white jacket with a dark bow at the neck and a small blue and pink motif on the back.
+
+This is unofficial fan art of [Eyo](https://booth.pm/ja/items/2630437) by STUDIO JINGO · ©ジンゴ. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Guild Receptionist · 受付嬢さん
 
 ![Guild Receptionist in Java Edition, from the front, at an angle and from the back](skins/guild-receptionist/screenshots/turnaround.png)
