@@ -146,6 +146,16 @@ Choose Slim and turn on the outer layers. Look for the checked hair ornament, th
 
 This is unofficial fan art of [Ruche](https://booth.pm/ja/items/1327045) by ぷらすわん · 有坂みと. Pixel skin and in-game screenshots by meteosimaji.
 
+## Rue · こぐまのルウ
+
+![Rue in Java Edition, from the front, at an angle and from the back](skins/rue/screenshots/turnaround.png)
+
+[Download Rue · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/rue-v1.0.0/rue-slim.png)　·　[Close-ups and armor](skins/rue/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. The soft blue outfit has white cuffs, a long pale stripe down the back and golden shoes.
+
+This is unofficial fan art of [Rue](https://booth.pm/ja/items/3117795) by もち山金魚. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Rusk · ラスク
 
 ![Rusk in Java Edition, from the front, at an angle and from the back](skins/rusk/screenshots/turnaround.png)
