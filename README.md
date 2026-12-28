@@ -226,6 +226,16 @@ Choose Slim and turn on the outer layers. A gold border runs around the teal jac
 
 This is unofficial fan art of [Mishe](https://booth.pm/ja/items/1256087) by ポンデロニウム研究所. Pixel skin and in-game screenshots by meteosimaji.
 
+## Mizuki · 瑞希
+
+![Mizuki in Java Edition, from the front, at an angle and from the back](skins/mizuki/screenshots/turnaround.png)
+
+[Download Mizuki · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/mizuki-v1.0.0/mizuki-slim.png)　·　[Close-ups and armor](skins/mizuki/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. Cool blue accents repeat at the eyes and collar. The dark bands on the sleeves line up with the trim on the boots.
+
+This is unofficial fan art of [Mizuki](https://booth.pm/ja/items/5132797) by IKUSIA · ©Paryi. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Nayu · ナユ
 
 ![Nayu in Java Edition, from the front, at an angle and from the back](skins/nayu/screenshots/turnaround.png)
