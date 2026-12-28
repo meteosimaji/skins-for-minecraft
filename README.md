@@ -468,6 +468,18 @@ Choose Slim and turn on the outer layers. The preview shows the original outfit.
 
 This fan work depicts [Hatsune Miku](https://piapro.net/intl/en_character.html), a character by Crypton Future Media, INC., under the [Piapro Character License](https://piapro.jp/license/pcl/summary). The second outfit is inspired by [Rabbit Hole](https://otoiro.co.jp/topics/100602/) by DECO*27, with video by OTOIRO and illustration by おむたつ.
 
+## Kasane Teto · 重音テト
+
+![Kasane Teto in Java Edition, from the front, at an angle and from the back](skins/teto/screenshots/utau-turnaround.png)
+
+[UTAU PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/teto-v1.0.0/teto-utau-slim.png)　·　[Synthesizer V AI PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/teto-v1.0.0/teto-sv-slim.png)　·　[Override PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/teto-v1.0.0/teto-override-slim.png)
+
+[More views and credits](skins/teto/)　·　[Download ZIP](https://github.com/meteosimaji/skins-for-minecraft/releases/download/teto-v1.0.0/teto-v1.0.0.zip)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. The preview shows the UTAU outfit. See the Synthesizer V AI jacket and the Override cap in the full gallery.
+
+This fan work depicts [Kasane Teto](https://kasaneteto.jp/) © 線・小山乃舞世・TWINDRILL. See the [character guidelines](https://kasaneteto.jp/guideline/character.html). The Override outfit is inspired by [オーバーライド](https://www.youtube.com/watch?v=LLjfal8jCYI) by 吉田夜世, with artwork by シシア.
+
 ## Chocolat · ショコラ
 
 ![Chocolat in Java Edition, from the front, at an angle and from the back](skins/chocolat/screenshots/turnaround.png)
