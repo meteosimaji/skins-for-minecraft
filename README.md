@@ -46,6 +46,16 @@ Choose Slim and turn on the outer layers. A long red tie matches the ribbon at t
 
 This is unofficial fan art of [Guild Receptionist](https://booth.pm/ja/items/1568317) by ぷらすわん · 有坂みと. Pixel skin and in-game screenshots by meteosimaji.
 
+## Ichinose · 一ノ瀬
+
+![Ichinose in Java Edition, from the front, at an angle and from the back](skins/ichinose/screenshots/turnaround.png)
+
+[Download Ichinose · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/ichinose-v1.0.0/ichinose-slim.png)　·　[Close-ups and armor](skins/ichinose/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. The ice-blue trim continues from the cuffs to the shoes, with a narrow ribbon down the back.
+
+This is unofficial fan art of [Ichinose](https://booth.pm/ja/items/6094995) by IKUSIA · ©Paryi. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Imeris · イメリス
 
 ![Imeris in Java Edition, from the front, at an angle and from the back](skins/imeris/screenshots/turnaround.png)
