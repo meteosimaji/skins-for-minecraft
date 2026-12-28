@@ -456,6 +456,18 @@ Choose Slim and turn on the outer layers. A white collar frames the blue jacket.
 
 This is unofficial fan art of [Usasaki](https://booth.pm/ja/items/3550881) by もち山金魚. Pixel skin and in-game screenshots by meteosimaji.
 
+## Hatsune Miku · 初音ミク
+
+![Hatsune Miku in Java Edition, from the front, at an angle and from the back](skins/miku/screenshots/original-turnaround.png)
+
+[Original PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/miku-v1.0.0/miku-original-slim.png)　·　[Rabbit Hole PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/miku-v1.0.0/miku-rabbit-hole-slim.png)
+
+[More views and credits](skins/miku/)　·　[Download ZIP](https://github.com/meteosimaji/skins-for-minecraft/releases/download/miku-v1.0.0/miku-v1.0.0.zip)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. The preview shows the original outfit. The second design pairs pale hair with a pink bow.
+
+This fan work depicts [Hatsune Miku](https://piapro.net/intl/en_character.html), a character by Crypton Future Media, INC., under the [Piapro Character License](https://piapro.jp/license/pcl/summary). The second outfit is inspired by [Rabbit Hole](https://otoiro.co.jp/topics/100602/) by DECO*27, with video by OTOIRO and illustration by おむたつ.
+
 ## Chocolat · ショコラ
 
 ![Chocolat in Java Edition, from the front, at an angle and from the back](skins/chocolat/screenshots/turnaround.png)
