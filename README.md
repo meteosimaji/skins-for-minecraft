@@ -316,6 +316,16 @@ Choose Slim and turn on the outer layers. The soft blue outfit has white cuffs, 
 
 This is unofficial fan art of [Rue](https://booth.pm/ja/items/3117795) by もち山金魚. Pixel skin and in-game screenshots by meteosimaji.
 
+## Rurune · ルルネ
+
+![Rurune in Java Edition, from the front, at an angle and from the back](skins/rurune/screenshots/turnaround.png)
+
+[Download Rurune · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/rurune-v1.0.0/rurune-slim.png)　·　[Close-ups and armor](skins/rurune/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. A turquoise tie runs down the dark jacket, with silver hair at the back and a checkerboard pattern on the shoes.
+
+This is unofficial fan art of [Rurune](https://booth.pm/ja/items/5957830) by IKUSIA · ©Paryi. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Rusk · ラスク
 
 ![Rusk in Java Edition, from the front, at an angle and from the back](skins/rusk/screenshots/turnaround.png)
