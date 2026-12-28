@@ -480,6 +480,18 @@ Choose Slim and turn on the outer layers. The preview shows the UTAU outfit. See
 
 This fan work depicts [Kasane Teto](https://kasaneteto.jp/) © 線・小山乃舞世・TWINDRILL. See the [character guidelines](https://kasaneteto.jp/guideline/character.html). The Override outfit is inspired by [オーバーライド](https://www.youtube.com/watch?v=LLjfal8jCYI) by 吉田夜世, with artwork by シシア.
 
+## Kagamine Len · 鏡音レン
+
+![Kagamine Len in Java Edition, from the front, at an angle and from the back](skins/len/screenshots/original-turnaround.png)
+
+[Original PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/len-v1.0.0/len-original-slim.png)
+
+[More views and credits](skins/len/)　·　[Download ZIP](https://github.com/meteosimaji/skins-for-minecraft/releases/download/len-v1.0.0/len-v1.0.0.zip)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. Yellow trim runs from the sailor collar to the edge of the shorts, with blue details at the wrists.
+
+This fan work depicts [Kagamine Len](https://piapro.net/intl/en_character.html), a character by Crypton Future Media, INC., under the [Piapro Character License](https://piapro.jp/license/pcl/summary).
+
 ## Chocolat · ショコラ
 
 ![Chocolat in Java Edition, from the front, at an angle and from the back](skins/chocolat/screenshots/turnaround.png)
