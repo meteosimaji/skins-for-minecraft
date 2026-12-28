@@ -86,6 +86,16 @@ Choose Slim and turn on the outer layers. Look for the black hair clip, red cuff
 
 This is unofficial fan art of [Karin](https://booth.pm/ja/items/3470989) by あまとうさぎ. Pixel skin and in-game screenshots by meteosimaji.
 
+## Kikyo · 桔梗
+
+![Kikyo in Java Edition, from the front, at an angle and from the back](skins/kikyo/screenshots/turnaround.png)
+
+[Download Kikyo · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/kikyo-v1.0.0/kikyo-slim.png)　·　[Close-ups and armor](skins/kikyo/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. A red ribbon sits under the white collar. The dark headband and pale trim echo the layers of the skirt.
+
+This is unofficial fan art of [Kikyo](https://booth.pm/ja/items/3681787) by ポンデロニウム研究所 · ©ぽんでろ. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Kipfel · キプフェル
 
 ![Kipfel in Java Edition, from the front, at an angle and from the back](skins/kipfel/screenshots/turnaround.png)
