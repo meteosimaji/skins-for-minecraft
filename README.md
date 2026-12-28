@@ -256,6 +256,16 @@ Choose Slim and turn on the outer layers. A gold bow sits beneath the long teal 
 
 This is unofficial fan art of [Rindo](https://booth.pm/ja/items/3443188) by STUDIO JINGO · ©ジンゴ. Pixel skin and in-game screenshots by meteosimaji.
 
+## Ririka · りりか
+
+![Ririka in Java Edition, from the front, at an angle and from the back](skins/ririka/screenshots/turnaround.png)
+
+[Download Ririka · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/ririka-v1.0.0/ririka-slim.png)　·　[Close-ups and armor](skins/ririka/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. A dark bow stands out against the pink sleeves, with smaller black ribbons on the sides of the hair.
+
+This is unofficial fan art of [Ririka](https://booth.pm/ja/items/6373683) by IKUSIA · ©Paryi. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Ruche · ルーシュ
 
 ![Ruche in Java Edition, from the front, at an angle and from the back](skins/ruche/screenshots/turnaround.png)
