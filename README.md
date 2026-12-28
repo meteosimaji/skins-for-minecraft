@@ -396,6 +396,16 @@ Choose Slim and turn on the outer layers. The blue bow matches the highlights at
 
 This is unofficial fan art of [Sephira](https://booth.pm/ja/items/2953001) by ぷらすわん · @有坂みと. Pixel skin and in-game screenshots by meteosimaji.
 
+## Shinano · しなの
+
+![Shinano in Java Edition, from the front, at an angle and from the back](skins/shinano/screenshots/turnaround.png)
+
+[Download Shinano · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/shinano-v1.0.0/shinano-slim.png)　·　[Close-ups and armor](skins/shinano/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. A dark bow and gold buttons run down the light jacket, with a black hair clip on one side.
+
+This is unofficial fan art of [Shinano](https://booth.pm/ja/items/6106863) by ポンデロニウム研究所 · @ぽんでろ. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Suzuhana · すずはな
 
 ![Suzuhana in Java Edition, from the front, at an angle and from the back](skins/suzuhana/screenshots/turnaround.png)
