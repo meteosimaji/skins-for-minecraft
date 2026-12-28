@@ -206,6 +206,16 @@ Choose Slim and turn on the outer layers. A pink bow sits at the collar of the b
 
 This is unofficial fan art of [Milk Re](https://booth.pm/ja/items/2953391) by あまとうさぎ. Pixel skin and in-game screenshots by meteosimaji.
 
+## Milltina · ミルティナ
+
+![Milltina in Java Edition, from the front, at an angle and from the back](skins/milltina/screenshots/turnaround.png)
+
+[Download Milltina · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/milltina-v1.0.0/milltina-slim.png)　·　[Close-ups and armor](skins/milltina/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. Dark sleeves frame the pale front panel, and the straps cross over the back of the outfit.
+
+This is unofficial fan art of [Milltina](https://booth.pm/ja/items/6538026) by DOLOS art · @DOLOS_VRChat. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Minahoshi · みなほし
 
 ![Minahoshi in Java Edition, from the front, at an angle and from the back](skins/minahoshi/screenshots/turnaround.png)
