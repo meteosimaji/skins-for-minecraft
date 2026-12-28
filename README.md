@@ -106,6 +106,16 @@ Choose Slim and turn on the outer layers. Dark ears peek out above the pale hair
 
 This is unofficial fan art of [Kumaly](https://booth.pm/ja/items/7928592) by STUDIO JINGO · ©ジンゴ. Pixel skin and in-game screenshots by meteosimaji.
 
+## Lime · ライム
+
+![Lime in Java Edition, from the front, at an angle and from the back](skins/lime/screenshots/turnaround.png)
+
+[Download Lime · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/lime-v1.0.0/lime-slim.png)　·　[Close-ups and armor](skins/lime/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. A blue bow and two long ribbon ends sit above a thin black belt. The pale hair extends down the back.
+
+This is unofficial fan art of [Lime](https://booth.pm/ja/items/4876459) by あまとうさぎ. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Mamehinata · まめひなた
 
 ![Mamehinata in Java Edition, from the front, at an angle and from the back](skins/mamehinata/screenshots/turnaround.png)
