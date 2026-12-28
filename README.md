@@ -66,6 +66,16 @@ Choose Slim and turn on the outer layers. Blue hair frames the white cap. Twin r
 
 This is unofficial fan art of [Imeris](https://booth.pm/ja/items/3040745) by STUDIO JINGO · ©ジンゴ. Pixel skin and in-game screenshots by meteosimaji.
 
+## Kaguya · 輝夜
+
+![Kaguya in Java Edition, from the front, at an angle and from the back](skins/kaguya/screenshots/turnaround.png)
+
+[Download Kaguya · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/kaguya-v1.0.0/kaguya-slim.png)　·　[Close-ups and armor](skins/kaguya/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. The white collar frames a red bow with a single gold accent. Long brown hair falls over the back of the dark jacket.
+
+This is unofficial fan art of [Kaguya](https://booth.pm/ja/items/8562330) by IKUSIA · ©Paryi. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Karin · カリン
 
 ![Karin in Java Edition, from the front, at an angle and from the back](skins/karin/screenshots/turnaround.png)
