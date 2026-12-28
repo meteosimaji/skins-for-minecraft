@@ -126,6 +126,16 @@ Choose Slim and turn on the outer layers. A turquoise bow sits under the chin, a
 
 This is unofficial fan art of [Manuka](https://booth.pm/ja/items/5058077) by STUDIO JINGO · ©ジンゴ. Pixel skin and in-game screenshots by meteosimaji.
 
+## Mao · 真央
+
+![Mao in Java Edition, from the front, at an angle and from the back](skins/mao/screenshots/turnaround.png)
+
+[Download Mao · 64 × 64 PNG](https://github.com/meteosimaji/skins-for-minecraft/releases/download/mao-v1.0.0/mao-slim.png)　·　[Close-ups and armor](skins/mao/)　·　[Skin use terms](LICENSE.md)
+
+Choose Slim and turn on the outer layers. Pale hair frames amber eyes, with gray fastenings on the black outfit and bands around the arms.
+
+This is unofficial fan art of [Mao](https://booth.pm/ja/items/6846646) by IKUSIA · ©Paryi. Pixel skin and in-game screenshots by meteosimaji.
+
 ## Maple · メープル
 
 ![Maple in Java Edition, from the front, at an angle and from the back](skins/maple/screenshots/turnaround.png)
